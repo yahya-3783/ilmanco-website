@@ -1,0 +1,5 @@
+# design-skill working files (checker reports, browser profiles, photo search cache)
+.taste-skill/
+shots/
+node_modules/
+.DS_Store
